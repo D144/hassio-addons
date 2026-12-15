@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.5.26-dev-20261213-0343-5dfa90f (2026-12-15)
+
+> 🚀 **Latest Edge Update Trigger:** **Auto-fix (prettier,markdownlint)** ([`6d328a169`](https://github.com/FaserF/hassio-addons/commit/6d328a169))
+
+### ✨ New Features
+
+- **shielddns:** Add persistent credential vault key option and data dir env ([5dfa90fca](https://github.com/FaserF/hassio-addons/commit/5dfa90fca))
+
 ## 2.5.25 (2026-12-09)
 
 ### 🔧 Maintenance

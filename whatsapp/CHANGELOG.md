@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.2.7-dev-20261215-2120-cbf6404 (2026-12-15)
+
+> 🚀 **Latest Edge Update Trigger:** **Auto-fix (ruff,prettier,markdownlint) + update project manifests** ([`cb584c5bf`](https://github.com/FaserF/hassio-addons/commit/cb584c5bf))
+
+### ✨ New Features
+
+- **auth,oidc:** Add optional OIDC SSO, MCP metadata proxy, oauth2-proxy toggles, and remove wealth_ui ([cbf640457](https://github.com/FaserF/hassio-addons/commit/cbf640457))
+- **ingress:** Prefer X-Forwarded-Prefix with X-Ingress-Path fallback ([036e97072](https://github.com/FaserF/hassio-addons/commit/036e97072))
+
+### 🐛 Bug Fixes
+
+- Small fixes and improvements ([4340db8ea](https://github.com/FaserF/hassio-addons/commit/4340db8ea))
+
 ## 2.2.6 (2026-12-14)
 
 ### 🐛 Bug Fixes

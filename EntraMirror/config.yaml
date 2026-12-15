@@ -1,8 +1,7 @@
 ---
-name: EntraMirror
-version: "0.2.3"
+name: EntraMirror (Edge)
+version: "0.2.4-dev-20261215-2120-cbf6404"
 slug: entramirror
-image: ghcr.io/faserf/hassio-addons-entramirror-{arch}
 description: Microsoft Entra ID Tenant Backup, Restore, Synchronization & Cloning for Home Assistant.
 url: https://github.com/FaserF/EntraMirror
 arch:

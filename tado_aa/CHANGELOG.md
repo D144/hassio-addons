@@ -1,5 +1,18 @@
 # Changelog
 
+## 3.0.2-dev-20261214-1519-077e0e6 (2026-12-15)
+
+> [!CAUTION]
+> **DEPRECATED / END OF LIFE:** This add-on is no longer maintained and will receive no further updates.
+> **AUTOMATIC MIGRATION:** Updating to this release will **AUTOMATICALLY** install the native replacement integration, migrate your existing configuration/data, register it in **Home Assistant Marketplace**, and stop this add-on.
+> Replacement repository: [https://github.com/FaserF/ha-tado_aa](https://github.com/FaserF/ha-tado_aa)
+
+> 🚀 **Latest Edge Update Trigger:** **docs: Strip duplicate DEPRECATION_NOTICE and Unsupported blocks in standardize_readmes.py** ([`f9140eced`](https://github.com/FaserF/hassio-addons/commit/f9140eced))
+
+### 📚 Documentation
+
+- **docs:** Strip duplicate DEPRECATION_NOTICE and Unsupported blocks in standardize_readmes.py ([f9140eced](https://github.com/FaserF/hassio-addons/commit/f9140eced))
+
 ## 3.0.1 (2026-12-14)
 
 > [!CAUTION]

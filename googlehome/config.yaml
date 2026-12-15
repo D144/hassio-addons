@@ -1,7 +1,6 @@
-name: "Google Auth Hub (Deprecated)"
-version: "2.0.1"
+name: "Google Auth Hub (Deprecated) (Edge)"
+version: "2.0.2-dev-20261215-2240-bed3eb7"
 slug: "googlehome"
-image: ghcr.io/faserf/hassio-addons-googlehome-{arch}
 description: "[DEPRECATED] No longer maintained. Replaced by native token & FindMy management inside FaserF/ha-googlehome."
 url: "https://github.com/FaserF/ha-googlehome"
 arch:
@@ -34,3 +33,4 @@ hassio_api: true
 ingress: true
 ingress_port: 8195
 ingress_entry: /
+stage: experimental

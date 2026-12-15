@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.4.16-dev-20261215-2120-cbf6404 (2026-12-15)
+
+> 🚀 **Latest Edge Update Trigger:** **Auto-fix (ruff,prettier,markdownlint) + update project manifests** ([`cb584c5bf`](https://github.com/FaserF/hassio-addons/commit/cb584c5bf))
+
+### ✨ New Features
+
+- **auth,oidc:** Add optional OIDC SSO, MCP metadata proxy, oauth2-proxy toggles, and remove wealth_ui ([cbf640457](https://github.com/FaserF/hassio-addons/commit/cbf640457))
+
 ## 3.4.15 (2026-12-09)
 
 ### 📚 Documentation

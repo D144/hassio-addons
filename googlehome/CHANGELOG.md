@@ -1,5 +1,27 @@
 # Changelog
 
+## 2.0.2-dev-20261215-2240-bed3eb7 (2026-12-15)
+
+> [!CAUTION]
+> **DEPRECATED / END OF LIFE:** This add-on is no longer maintained and will receive no further updates.
+> **AUTOMATIC MIGRATION:** Updating to this release will **AUTOMATICALLY** install the native replacement integration, migrate your existing configuration/data, register it in **Home Assistant Marketplace**, and stop this add-on.
+> Replacement repository: [https://github.com/FaserF/ha-googlehome](https://github.com/FaserF/ha-googlehome)
+
+> 🚀 **Latest Edge Update Trigger:** **googlehome: Import Any for pure ASGI middleware** ([`bed3eb758`](https://github.com/FaserF/hassio-addons/commit/bed3eb758))
+
+### ✨ New Features
+
+- **ingress:** Prefer X-Forwarded-Prefix with X-Ingress-Path fallback ([036e97072](https://github.com/FaserF/hassio-addons/commit/036e97072))
+
+### 🐛 Bug Fixes
+
+- **googlehome:** Import Any for pure ASGI middleware ([bed3eb758](https://github.com/FaserF/hassio-addons/commit/bed3eb758))
+- **ci,lint:** Convert googlehome activity middleware to pure ASGI and format media-hub ([ba719733d](https://github.com/FaserF/hassio-addons/commit/ba719733d))
+
+### 📚 Documentation
+
+- **docs:** Strip duplicate DEPRECATION_NOTICE and Unsupported blocks in standardize_readmes.py ([f9140eced](https://github.com/FaserF/hassio-addons/commit/f9140eced))
+
 ## 2.0.1 (2026-12-14)
 
 > [!CAUTION]

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3-dev-20261215-2249-176531b (2026-12-15)
+
+- Edge development build tracking `master` toward `1.0.3` ([`176531b7c`](https://github.com/FaserF/hassio-addons/commit/176531b7c))
+
 ## 1.0.2 (2026-12-15)
 
 ### ✨ New Features

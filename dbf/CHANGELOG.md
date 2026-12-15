@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.16-dev-20261212-2253-3468635 (2026-12-15)
+
+> 🚀 **Latest Edge Update Trigger:** **Auto-fix (prettier,markdownlint)** ([`9bae02e21`](https://github.com/FaserF/hassio-addons/commit/9bae02e21))
+
+### 🐛 Bug Fixes
+
+- **dbf:** Prevent Cache::File corruption and bound cache size ([9e7377305](https://github.com/FaserF/hassio-addons/commit/9e7377305))
+
 ## 1.1.15 (2026-12-09)
 
 ### ✨ New Features

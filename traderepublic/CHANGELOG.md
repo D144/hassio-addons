@@ -1,5 +1,22 @@
 # Changelog
 
+## 3.0.2-dev-20261215-1643-84c910b (2026-12-15)
+
+> [!CAUTION]
+> **DEPRECATED / END OF LIFE:** This add-on is no longer maintained and will receive no further updates.
+> **AUTOMATIC MIGRATION:** Updating to this release will **AUTOMATICALLY** install the native replacement integration, migrate your existing configuration/data, register it in **Home Assistant Marketplace**, and stop this add-on.
+> Replacement repository: [https://github.com/FaserF/ha-finance-hub](https://github.com/FaserF/ha-finance-hub)
+
+> 🚀 **Latest Edge Update Trigger:** **Auto-fix (ruff,prettier,markdownlint) + update project manifests** ([`fda9816b1`](https://github.com/FaserF/hassio-addons/commit/fda9816b1))
+
+### ✨ New Features
+
+- **ingress:** Prefer X-Forwarded-Prefix with X-Ingress-Path fallback ([036e97072](https://github.com/FaserF/hassio-addons/commit/036e97072))
+
+### 📚 Documentation
+
+- **docs:** Strip duplicate DEPRECATION_NOTICE and Unsupported blocks in standardize_readmes.py ([f9140eced](https://github.com/FaserF/hassio-addons/commit/f9140eced))
+
 ## 3.0.1 (2026-12-14)
 
 > [!CAUTION]
